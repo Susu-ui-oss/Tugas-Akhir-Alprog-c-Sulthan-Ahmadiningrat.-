@@ -21,6 +21,9 @@ Pembuatan program yang dapat mencatat setiap transaksi pembeli ke dalam memori, 
 ## 6. Batasan Masalah
 + Program masih berjalan melalui terminal dan belum memiliki *Graphical User Interface* (GUI) maupun koneksi basis data permanen.
 + Program belum mendukung pencetakan struk fisik untuk para pembeli.
++ Program belum bisa untuk memperbarui stok buah.
++ Program belum bisa untuk memproses ketika pembeli ingin membeli lebih dari 1 varian jus buah *misalnya: pembeli ingin memesan jus mangga 2 cup dan jus pisang 1 cup, maka penjual dan/atau kasir harus memasukkan input `tambahPesanan()` 2 kali dan ini lumayan memakan waktu.
+
 
 ## 7. Rencana Struktur Data, Sorting, dan Searching
 + **Rencana struktur data:** Menggunakan array of struct Pesanan dengan kapasitas maksimal 50 transaksi per hari (disediakan 5 data contoh awal). Atribut di dalam struct Pesanan meliputi: `idPesanan (int)`, `namaPembeli (string)`, `jenisPaket (int: 1 = Single 1 Buah, 2 = Mix 2 Buah)`, `idxBuah1 (int)`, `idxBuah2 (int: indeks buah kedua atau -1 jika paket Single)`, `deskripsiMenu (string)`, `jumlahCup (int)`, `totalHarga (int)`, dan `statusSelesai (int: 0 = Belum Dibuat, 1 = Sudah Dibuat)`. Dilengkapi array pendukung `stokTakaran[5] (int)` untuk melacak sisa takaran 5 bahan buah dasar (Jeruk, Mangga, Melon, Pisang, Strawberry) yang berkurang otomatis setiap transaksi masuk, sekaligus menghitung prediksi sisa cup yang masih dapat diproduksi dan menampilkan buah paling diminati/kurang diminati pembeli.
