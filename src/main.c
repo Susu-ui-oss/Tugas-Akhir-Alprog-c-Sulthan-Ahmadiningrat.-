@@ -9,7 +9,13 @@ int jumlahCup;
 int totalHarga;
 int status;
 };
-struct pesanan daftarPesanan[50];
+struct pesanan daftarPesanan[50]={
+{101,"Fathur",0,2,20000,1},
+{102,"Hazel",1,3,27000,1},
+{103,"Raihan",2,1,8000,0},
+{104,"Ibnu",3,1,8000,1},
+{105,"Fathir",4,4,40000,0}    
+};
 int jumlahPesanan = 5;
 char namaBuah[5][15] = {"Jeruk", "Mangga", "Melon", "Pisang", "Strawberry"};
 int hargaBuah[5] = {10000, 9000, 8000, 8000, 10000};
@@ -19,6 +25,8 @@ void tambahPesanan();
 void tampilkanPesanan();
 void ubahStatus();
 void rekapDanStok();
+void urutkanTerlaris();
+void cariPesanan();
 
 int main(){
     int menu;
@@ -43,9 +51,9 @@ int main(){
             }else if (menu==4){
                 rekapDanStok();
             }else if (menu==5){
-                printf("menu 5\n");
+                urutkanTerlaris();
             }else if (menu==6){
-                printf("menu 6\n");
+                cariPesanan();
             }else if (menu==0){
                 printf("Terimakasih Semoga Harimu Menyenangkan :)\n");
                 return 0;
@@ -107,14 +115,19 @@ void tampilkanPesanan(){
         printf ("Pesanan Belum Tersedia");
         return;
     }else{
-        printf ("=== Hasil Pesanan ===");
+        printf ("\n=== Hasil Pesanan ===\n");
         for (int i = 0; i<jumlahPesanan; i++){
             int b = daftarPesanan[i].pilihanBuah;
-            printf("ID:%d | %s | Jus %s (%d Cup) | Rp.%d| ", daftarPesanan[i].id, daftarPesanan[i].namaPembeli, namaBuah[b], daftarPesanan[i].jumlahCup, daftarPesanan[i].totalHarga);
+            printf("Pesanan ke-%d\n", i+1);
+            printf("ID          :%d\n", daftarPesanan[i].id);
+            printf("Nama        :%s\n", daftarPesanan[i].namaPembeli);            
+            printf("Jus         :%s\n", namaBuah[b]);            
+            printf("Cup         :%d\n", daftarPesanan[i].jumlahCup);            
+            printf("Total Harga :%d\n", daftarPesanan[i].totalHarga);            
             if (daftarPesanan[i].status==1){
-                printf("Pesanan sudah dibuat\n");
+                printf("Pesanan sudah dibuat\n\n");
             }else{
-                printf("Pesanan belum dibuat\n");
+                printf("Pesanan belum dibuat\n\n");
             }
         }
     }
@@ -122,7 +135,7 @@ void tampilkanPesanan(){
 
 void ubahStatus(){
     int cariId;
-    printf ("Masukkan ID Pesanan yang Ingin diSelesaikan: ");
+    printf ("\nMasukkan ID pesanan yang ingin diselesaikan: ");
     scanf ("%d", &cariId);
 
     for (int k = 0; k<jumlahPesanan; k++){
@@ -141,9 +154,6 @@ void rekapDanStok(){
     for (int l = 0; l<jumlahPesanan; l++){
         totalPendapatan = totalPendapatan + daftarPesanan[l].totalHarga;
         totalCup = totalCup + daftarPesanan[l].jumlahCup;
-    }
-    printf ("=== Rekap Pendapatan dan Prediksi Stok ===\n");
-    printf ("Total Jus Terjual  : %d cup\n", totalCup); 
     printf ("Total Pendapatan   : Rp.%d\n", totalPendapatan);
 
     for (int p = 0; p<5; p++){
@@ -153,5 +163,57 @@ void rekapDanStok(){
         }else{
             printf ("\n");
         }
+    }
+    }
+}
+
+void urutkanTerlaris(){
+int terjual[5]={0,0,0,0,0};
+int urutan[5]={0,1,2,3,4};
+
+for (int q = 0; q < jumlahPesanan; q++){
+    int r = daftarPesanan[q].pilihanBuah;
+    terjual[r]=terjual[r]+daftarPesanan[q].jumlahCup;
+}
+for (int s = 0; s < 4; s++){
+    for (int t = 0; t < 4; t++){
+        int kiri = urutan [t];
+        int kanan = urutan [t+1];
+    
+    if (terjual [kiri]<terjual[kanan]){
+        int temp = urutan [t];
+        urutan [t] = urutan[t+1];
+        urutan [t+1] = temp;
+    }
+    }
+}
+printf ("\n Urutan Jus Paling Laris\n");
+for (int u = 0; u < 5; u++){
+    int b = urutan [u];
+    printf ("Peringkat %d: Jus %s terjual %d cup \n", u+1, namaBuah[u], terjual[u]);
+}
+printf ("Jus yang paling laris adalah jus %s\n", namaBuah[urutan[0]]);
+printf ("Jus yang kurang laris adalah jus %s\n", namaBuah[urutan[4]]);
+}
+
+void cariPesanan(){
+    char namaDicari[30];
+    int ketemu;
+    printf ("\nMasukkan Nama Pembeli yang Ingin Dicari: ");
+    scanf ("%s", namaDicari);
+
+    for (int v = 0; v < jumlahPesanan; v++){
+        if (strcmp(daftarPesanan[v].namaPembeli,namaDicari)==0){
+            int b = daftarPesanan[v].pilihanBuah;
+            printf("ID          : %d\n", daftarPesanan[v].id);            
+            printf("Nama        : %s\n",daftarPesanan[v].namaPembeli);            
+            printf("Jus         : %s\n",namaBuah[b]);            
+            printf("Cup         : %d\n",daftarPesanan[v].jumlahCup);            
+            printf("Total Harga : %d\n",daftarPesanan[v].totalHarga);
+            ketemu = 1;            
+        }
+    }
+    if (ketemu==0){
+        printf("Pesanan atas nama %s Invalid\n", namaDicari);
     }
 }
