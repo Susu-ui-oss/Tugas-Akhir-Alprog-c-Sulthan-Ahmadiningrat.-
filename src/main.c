@@ -13,7 +13,7 @@ struct pesanan daftarPesanan[50]={
 {101,"Fathur",0,2,20000,1},
 {102,"Hazel",1,3,27000,1},
 {103,"Raihan",2,1,8000,0},
-{104,"Ibnu",3,1,8000,1},
+{104,"Ibnu",3,2,8000,1},
 {105,"Fathir",4,4,40000,0}    
 };
 int jumlahPesanan = 5;
@@ -154,14 +154,14 @@ void rekapDanStok(){
     for (int l = 0; l<jumlahPesanan; l++){
         totalPendapatan = totalPendapatan + daftarPesanan[l].totalHarga;
         totalCup = totalCup + daftarPesanan[l].jumlahCup;
-    printf ("Total Pendapatan   : Rp.%d\n", totalPendapatan);
+    printf ("\nTotal Pendapatan   : Rp.%d\n", totalPendapatan);
 
     for (int p = 0; p<5; p++){
         printf ("%d. %s dengan sisa %d dan prediksi jus yang bisa dibuat %d cup", p+1, namaBuah[p], stokBuah[p], stokBuah[p]);
         if (stokBuah[p]<=2){
             printf ("HARUS RESTOCK\n");
-        }else{
-            printf ("\n");
+        }
+        else {printf("\n");
         }
     }
     }

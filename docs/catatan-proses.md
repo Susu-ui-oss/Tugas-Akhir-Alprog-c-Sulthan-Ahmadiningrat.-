@@ -15,7 +15,8 @@
 
 # Rabu, 2 Desember 2026
 ## Penulisan koding pada kode editor yaitu visual studio code.
-Menulis kode program utama di Visual Studio Code dari `struct pesanan`, fungsi `main()`, fungsi `tambahPesanan()`, fungsi `tampilkanPesanan()`
+Menulis kode program utama di Visual Studio Code dari `struct pesanan`, fungsi `main()`, fungsi `tambahPesanan()`, fungsi `tampilkanPesanan()`, fungsi `ubahStatus`, fungsi `rekapDanStok`, dan fungsi `urutkanTerlaris`, serta Finalisasi semua kode program.
+
 ## Kendala yang dihadapi beserta solusi
 **1. Eror Sintaks (`expected ';' before...`):** Proses compile gagal karena lupa dan terlewat menambahkan tanda titik koma (;) pada akhir pernyataan dan setelah kurung kurawal pada `struct pesanan`.
 + **Solusi:** Memeriksa nomor baris yang ditunjuk oleh pesan eror di visual studio code dan melengkapi tanda titik koma (':') yang kurang, terutama pada bagian `struct pesanan`.
@@ -40,11 +41,11 @@ Menulis kode program utama di Visual Studio Code dari `struct pesanan`, fungsi `
 
 |No|Bagian yang Dikerjakan|Status kodingan|
 |:---|:---|:---|
-|1|Pembuatan Struct Pemesanan|
-|2|Fungsi `main()`|
-|3|Fungsi `tambahPesanan()`|
-|4|Fungsi `tampilkanPesanan()`|
-|5|Fungsi `ubahStatus()`|
-|6|Fungsi `rekapDanStok()`|
-|7|Fungsi `urutkanTerlaris()`|
+|1|Pembuatan Struct Pemesanan|Sudah Dikerjakan (final)|
+|2|Fungsi `main()`|Sudah Dikerjakan (final)|
+|3|Fungsi `tambahPesanan()`|Sudah Dikerjakan (final)|
+|4|Fungsi `tampilkanPesanan()`|Sudah Dikerjakan (final)|
+|5|Fungsi `ubahStatus()`|Sudah Dikerjakan (final)|
+|6|Fungsi `rekapDanStok()`|Sudah Dikerjakan (final)|
+|7|Fungsi `urutkanTerlaris()`|Sudah Dikerjakan (final)|
 
