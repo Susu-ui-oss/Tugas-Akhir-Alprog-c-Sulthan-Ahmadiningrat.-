@@ -1,23 +1,24 @@
-# Senin, 30 Oktober 2026
+# Senin, 30 November 2026
 1. Pembuatan file tugas akhir alpro.
-2. Brainstroming untuk ide yang akan digunakan pada proyek yang dibuat.
+2. Brainstorming untuk ide yang akan digunakan pada proyek yang dibuat.
 3. Membuat sebuah sketsa awal yang berupa isi kasar dari `usulan-masalah.md`
 4. Mewawancarai penjual jus di lingkungan sekitar rumah.
 5. Update `catatan-proses.md` secara berkala.
 
 # Selasa, 1 Desember 2026
 1. Pembuatan file `README.md`, `catatan-proses.md`, `penggunaan-ai.md`, `pengujian.md`, `rancangan.md`, `usulan-masalah.md`.
-2. Pembuatan file src yang berupa kode editor `main.c`.
+2. Pembuatan file src yang berupa kode editor pada `src/main.c`.
 3. Merancang isi `usulan-masalah.md` (final).
 4. Mengisi `rancangan.md` (final).
 5. Pembuatan file `image` yang berisi gambar flowchart yang digunakan pada `rancangan.md` (final).
 6. Update `catatan-proses.md` secara berkala.
 
 # Rabu, 2 Desember 2026
-## Penulisan koding pada kode editor yaitu visual studio code.
-Menulis kode program utama di Visual Studio Code dari `struct pesanan`, fungsi `main()`, fungsi `tambahPesanan()`, fungsi `tampilkanPesanan()`, fungsi `ubahStatus`, fungsi `rekapDanStok`, dan fungsi `urutkanTerlaris`, serta Finalisasi semua kode program.
+1. Update `catatan-proses.md`.
+## A. Penulisan koding pada kode editor yaitu visual studio code.
+Menulis kode program utama di Visual Studio Code dari `struct pesanan()`, fungsi `main()`, fungsi `tambahPesanan()`, fungsi `tampilkanPesanan()`, fungsi `ubahStatus()`, fungsi `rekapDanStok()`, fungsi`caripesanan()`, dan fungsi `urutkanTerlaris()`, serta Finalisasi semua kode program.
 
-## Kendala yang dihadapi beserta solusi
+## B. Kendala yang dihadapi beserta solusi
 **1. Eror Sintaks (`expected ';' before...`):** Proses compile gagal karena lupa dan terlewat menambahkan tanda titik koma (;) pada akhir pernyataan dan setelah kurung kurawal pada `struct pesanan`.
 + **Solusi:** Memeriksa nomor baris yang ditunjuk oleh pesan eror di visual studio code dan melengkapi tanda titik koma (':') yang kurang, terutama pada bagian `struct pesanan`.
 
@@ -37,7 +38,7 @@ Menulis kode program utama di Visual Studio Code dari `struct pesanan`, fungsi `
 + **Solusi:** Menghapus blok `else` dari dalam perulangan `for` dan memindahkan pesan `"ID Pesanan tidak ditemukan"` ke bagian luar setelah perulangan `for` selesai mengecek seluruh elemen array.
 
 **7. Angka acak muncuk pada pesan konfirmasi:** Penulisan perintah `printf ("Status pesanan dengan ID %d diubah menjadi sudah dibuat\n");` terlewat mencantumkan variabel `cariId` setelah tanda koma, sehingga layar mencetak angka acak dari memori.
-+ **Solusi:** Dengan Melengkapi variabel `cariID` pada fungsi `printf` agar nomor ID yang diubah statusnya dapat menghasilkan tampilan dengan benar.
++ **Solusi:** Dengan Melengkapi variabel `cariId` pada fungsi `printf` agar nomor ID yang diubah statusnya dapat menghasilkan tampilan dengan benar.
 
 |No|Bagian yang Dikerjakan|Status kodingan|
 |:---|:---|:---|
@@ -48,4 +49,9 @@ Menulis kode program utama di Visual Studio Code dari `struct pesanan`, fungsi `
 |5|Fungsi `ubahStatus()`|Sudah Dikerjakan (final)|
 |6|Fungsi `rekapDanStok()`|Sudah Dikerjakan (final)|
 |7|Fungsi `urutkanTerlaris()`|Sudah Dikerjakan (final)|
+|8|Fungsi `cariPesanan()`|Sudah Dikerjakan (final)|
 
+# Kamis, 3 Desember 2026
+1. Penyelesaian `pengujian.md`.
+2. Revisi pada `rancangan.md` berupa penambahan kode non final. 
+3. Update `catatan-proses.md`.

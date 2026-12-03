@@ -13,7 +13,7 @@ struct pesanan daftarPesanan[50]={
 {101,"Fathur",0,2,20000,1},
 {102,"Hazel",1,3,27000,1},
 {103,"Raihan",2,1,8000,0},
-{104,"Ibnu",3,2,8000,1},
+{104,"Ibnu",3,2,16000,1},
 {105,"Fathir",4,4,40000,0}    
 };
 int jumlahPesanan = 5;
