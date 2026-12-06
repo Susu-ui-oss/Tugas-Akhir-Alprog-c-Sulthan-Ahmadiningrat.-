@@ -20,12 +20,12 @@ Dari beberapa masalah tersebut maka dapat disimpulkan bahwa pemilik usaha dan/at
 Solusi dari permasalahan yang terjadi adalah dengan pembuatan Sistem Kasir dan Monitoring Stok Kedai Jus Buah. Sistem ini dirancang untuk mendigitalisasi pencatatan transaksi harian sekaligus pemantauan sisa stok porsi buah secara otomatis.
 
 ### Fitur Utama Program
-1. **Tambah Pesanan ('tambahPesanan'):** Pada menu ini, sistem mencatat transaksi baru, menghitung total secara otomatis ('jumlahCup*hargaBuah'), mengurangi stok buah terkait, serta menampilkan peringatan "Harus Restock" jika sisa stok <= 2
-2. **Tampilkan Semua Pesanan('tampilkanPesanan'):** Pada menu ini, sistem menampilkan seluruh daftar transaksi beserta ID, nama pembeli, varian jus, jumlah cup, total harga dan status pembuatan.
-3. **Ubah Status Pesanan ('ubahStatus'):** Pada menu ini, sistem memperbarui status pesanan berdasarkan nomor ID dari pesanan yang belum dibuat yang ditandai dengan ('0') menjadi pesanan sudah dibuat yang dintandai dengan ('1').
-4. **Rekapitulasi Pendapatan dan Sisa Stok('rekapDanStok'):** pada menu ini, sistem menghitung total cup yang terjual, omset pendapatan, serta menampilkan sisa stok dan prediksi cup yang masih bisa dibuat untuk setiap varian buah.
-5. **Urutkan Varian Terlaris('urutkanTerlaris'):** Mengurutkan peringkat 5 varian jus dari yang paling laris hingga yang paling sedikit terjual.
-6. **Cari Nama Pembeli('cariPesanan'):** Mencari riwayat pesanan berdasarkan nama pembeli.
+1. **Tambah Pesanan (`tambahPesanan`):** Pada menu ini, sistem mencatat transaksi baru, menghitung total secara otomatis (`jumlahCup*hargaBuah`), mengurangi stok buah terkait, serta menampilkan peringatan "Harus Restock" jika sisa stok <= 2
+2. **Tampilkan Semua Pesanan(`tampilkanPesanan`):** Pada menu ini, sistem menampilkan seluruh daftar transaksi beserta ID, nama pembeli, varian jus, jumlah cup, total harga dan status pembuatan.
+3. **Ubah Status Pesanan (`ubahStatus`):** Pada menu ini, sistem memperbarui status pesanan berdasarkan nomor ID dari pesanan yang belum dibuat yang ditandai dengan (`0`) menjadi pesanan sudah dibuat yang dintandai dengan (`1`).
+4. **Rekapitulasi Pendapatan dan Sisa Stok(`rekapDanStok`):** pada menu ini, sistem menghitung total cup yang terjual, omset pendapatan, serta menampilkan sisa stok dan prediksi cup yang masih bisa dibuat untuk setiap varian buah.
+5. **Urutkan Varian Terlaris(`urutkanTerlaris`):** Mengurutkan peringkat 5 varian jus dari yang paling laris hingga yang paling sedikit terjual.
+6. **Cari Nama Pembeli(`cariPesanan`):** Mencari riwayat pesanan berdasarkan nama pembeli.
 
 ### Batasan Sistem
 + Kapasitas Penyimpanan dengan maksimal **50 Transaksi** per sesi program berjalan.
@@ -40,7 +40,7 @@ Solusi dari permasalahan yang terjadi adalah dengan pembuatan Sistem Kasir dan M
 ## 3. Rancangan Struktur Data dan Algoritma
 
 ### A. Struktur Data
-Program menggunakan 'struct pesanan' yang dikombinasikan dengan array global 'daftarPesanan[50]' serta array paralel untuk menyimpan data 5 varian buah ('namaBuah[5][15]', 'hargaBuah[5]', dan 'stokBuah[5]').
+Program menggunakan `struct pesanan` yang dikombinasikan dengan array global `daftarPesanan[50]` serta array paralel untuk menyimpan data 5 varian buah (`namaBuah[5][15]`, `hargaBuah[5]`, dan `stokBuah[5]`).
 | Tipe Data | Nama Field (`struct pesanan`) | Keterangan |
 |:---|:---|:---|
 | `int` | `id` | Nomor identitas unik transaksi (dimulai dari `101`) |

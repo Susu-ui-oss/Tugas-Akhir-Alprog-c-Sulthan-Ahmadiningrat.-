@@ -5,7 +5,7 @@
 4. Mewawancarai penjual jus di lingkungan sekitar rumah.
 5. Update `catatan-proses.md` secara berkala.
 
-# Selasa, 1 Desember 2026
+# Selasa, 01 Desember 2026
 1. Pembuatan file `README.md`, `catatan-proses.md`, `penggunaan-ai.md`, `pengujian.md`, `rancangan.md`, `usulan-masalah.md`.
 2. Pembuatan file src yang berupa kode editor pada `src/main.c`.
 3. Merancang isi `usulan-masalah.md` (final).
@@ -13,7 +13,7 @@
 5. Pembuatan file `image` yang berisi gambar flowchart yang digunakan pada `rancangan.md` (final).
 6. Update `catatan-proses.md` secara berkala.
 
-# Rabu, 2 Desember 2026
+# Rabu, 02 Desember 2026
 1. Update `catatan-proses.md`.
 ## A. Penulisan koding pada kode editor yaitu visual studio code.
 Menulis kode program utama di Visual Studio Code dari `struct pesanan()`, fungsi `main()`, fungsi `tambahPesanan()`, fungsi `tampilkanPesanan()`, fungsi `ubahStatus()`, fungsi `rekapDanStok()`, fungsi`caripesanan()`, dan fungsi `urutkanTerlaris()`, serta Finalisasi semua kode program.
@@ -51,7 +51,11 @@ Menulis kode program utama di Visual Studio Code dari `struct pesanan()`, fungsi
 |7|Fungsi `urutkanTerlaris()`|Sudah Dikerjakan (final)|
 |8|Fungsi `cariPesanan()`|Sudah Dikerjakan (final)|
 
-# Kamis, 3 Desember 2026
+# Kamis, 03 Desember 2026
 1. Penyelesaian `pengujian.md`.
 2. Revisi pada `rancangan.md` berupa penambahan kode non final. 
 3. Update `catatan-proses.md`.
+
+# Minggu, 06 Desember 2026
+1. Penyelesaian `laporan.md`.
+2. Update `catatan-proses.md`.
