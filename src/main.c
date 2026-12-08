@@ -12,7 +12,7 @@ int status;
 struct pesanan daftarPesanan[50]={
 {101,"Fathur",0,2,20000,1},
 {102,"Hazel",1,3,27000,1},
-{103,"Raihan",2,1,8000,0},
+{103,"Raihan",2,3,8000,0},
 {104,"Ibnu",3,2,16000,1},
 {105,"Fathir",4,4,40000,0}    
 };
@@ -187,10 +187,10 @@ for (int s = 0; s < 4; s++){
     }
     }
 }
-printf ("\n Urutan Jus Paling Laris\n");
-for (int u = 0; u < 5; u++){
-    int b = urutan [u];
-    printf ("Peringkat %d: Jus %s terjual %d cup \n", u+1, namaBuah[u], terjual[u]);
+printf ("\nUrutan Jus Paling Laris\n");
+for (int t = 0; t < 5; t++){
+    int b = urutan [t];
+    printf ("Peringkat %d: Jus %s terjual %d cup \n", t+1, namaBuah[urutan[t]], terjual[urutan[t]]);
 }
 printf ("Jus yang paling laris adalah jus %s\n", namaBuah[urutan[0]]);
 printf ("Jus yang kurang laris adalah jus %s\n", namaBuah[urutan[4]]);

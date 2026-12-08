@@ -1,4 +1,4 @@
-# Usulan Masalah: Sistem Pencacatan dan Pengumpulan Pesanan Kedai Jus
+# Usulan Masalah: Sistem Kasir dan Monitoring Stok Kedai Jus Buah
 
 ## 1. Konteks dan Calon Pengguna
 + Tempat: Kedai jus harian berskala kecil (UMKM).

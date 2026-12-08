@@ -59,3 +59,12 @@ Menulis kode program utama di Visual Studio Code dari `struct pesanan()`, fungsi
 # Minggu, 06 Desember 2026
 1. Penyelesaian `laporan.md`.
 2. Update `catatan-proses.md`.
+
+# Senin, 07 Desember 2026
+1. Penyelesaian `penggunaan-ai.md`.
+2. Update `catatan-proses.md`.
+
+# Selasa, 08 Desember 2026
+1. Penyelesaian `README.md`.
+2. Update `catatan-proses.md`.
+3. Pembuatan Video Presentasi 

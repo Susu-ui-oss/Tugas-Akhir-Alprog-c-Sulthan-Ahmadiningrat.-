@@ -1,4 +1,4 @@
-# Sistem Kasir dan Monitoring Stok Kedai Jus Buah (CLI)
+# Sistem Kasir dan Monitoring Stok Kedai Jus Buah 
 
 **Nama:** Sulthan Ahmadiningrat
 **NIM:** 2604935
@@ -87,16 +87,16 @@ Urutan Varian Terlaris
 
 
 ## 5. Tautan Berkas Repositori
-File Usulan Masalah: docs/usulan-masalah.md
-File Rancangan Sistem: docs/rancangan.md
-File Laporan Akhir: docs/laporan.md
-File Laporan Pengujian: docs/pengujian.md
-File Catatan Proses: docs/catatan-proses.md
-File Pernyataan Penggunaan AI: docs/penggunaan-ai.md
++ File Usulan Masalah:[Usulan Masalah](./docs/usulan-masalah.md)
++ File Rancangan Sistem: [Rancangan](./docs/rancangan.md)
++ File Laporan Akhir: [Laporan](./docs/laporan.md)
++ File Laporan Pengujian: [Pengujian](./docs/pengujian.md)
++ File Catatan Proses: [Catatan Proses](./docs/catatan-proses.md)
++ File Pernyataan Penggunaan AI: [Penggunaan AI](./docs/penggunaan-ai.md)
 
 
 ## 6. Link Video Presentasi
-* **Video Presentasi & Demo Program:** 
+* **Video Presentasi & Demo Program:** https://drive.google.com/file/d/1XnVH_X4tFR6G67AVbPZsHdw_4HBE7l64/view?usp=sharing
 
 
 ## 7. Sumber Pustaka dan Referensi Kode yang Digunakan
