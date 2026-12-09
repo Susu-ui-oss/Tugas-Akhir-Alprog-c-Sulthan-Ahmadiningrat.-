@@ -38,7 +38,6 @@ Solusi dari permasalahan yang terjadi adalah dengan pembuatan Sistem Kasir dan M
 
 
 ## 3. Rancangan Struktur Data dan Algoritma
-
 ### A. Struktur Data
 Program menggunakan `struct pesanan` yang dikombinasikan dengan array global `daftarPesanan[50]` serta array paralel untuk menyimpan data 5 varian buah (`namaBuah[5][15]`, `hargaBuah[5]`, dan `stokBuah[5]`).
 | Tipe Data | Nama Field (`struct pesanan`) | Keterangan |
@@ -63,7 +62,6 @@ Pengujian dilakukan secara menyeluruh melalui terminal pada `src/main.c` dengan 
 
 
 ## 5. Kesimpulan dan Saran Pengembangan
-
 ### Kesimpulan
 Sistem Kasir dan Monitoring Stok Kedai Jus Buah berbasis C berhasil dibangun sesuai kebutuhan pengguna di lapangan. Penerapan `struct`, array, perulangan, percabangan, *Linear Search*, dan *Bubble Sort* terbukti mampu mempermudah pencatatan transaksi, mencegah kehabisan stok mendadak melalui peringatan otomatis, serta menyajikan informasi varian jus terlaris secara cepat.
 
